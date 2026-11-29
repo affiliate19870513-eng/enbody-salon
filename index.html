@@ -203,6 +203,7 @@ p+p{margin-top:1em}
 .cta.line{background:#05923F;box-shadow:0 5px 0 #046B2E}
 .cta.line:active{box-shadow:0 1px 0 #046B2E}
 .head-cta.line{background:#05923F}
+.prices:has(.annual[hidden]){grid-template-columns:1fr;max-width:440px;margin-left:auto;margin-right:auto}
 .prices.one{grid-template-columns:1fr;max-width:440px;margin-left:auto;margin-right:auto}
 .cta-note{text-align:center;font-size:13px;color:var(--ink-soft);margin-top:12px}
 
@@ -413,6 +414,7 @@ footer .line-note{max-width:34em;margin:0 auto 10px;font-size:11.5px;color:#AEB5
       <p class="small">通常月額<span data-text="monthlyPrice">7,000</span><span class="nw">円</span><br><span data-phase="before"><span class="nw">11</span>/<span class="nw">22</span><wbr>（日）<wbr>0:<span class="nw">00</span>から<wbr>申し込めます。</span><span data-phase="during">下の<wbr><span class="nw">ボタン</span>から、<wbr>今すぐ<wbr>申し込めます。</span></p>
       <div class="cd-box" data-phase="before during"><p class="cd-box-label" data-cd-label></p><p class="cd-box-time" data-cd-big></p><p class="cd-box-period">申込期間：<span data-text="campaignPeriod"><span class="nw">11</span>/<span class="nw">22</span><wbr>（日）〜 <span class="nw">11</span>/<span class="nw">30</span><wbr>（月）<wbr><span class="nw">23</span>:<span class="nw">59</span></span></p></div>
       <a class="cta line" href="https://lin.ee/xUnPVEJ" data-href="lineUrl" data-cta="main" target="_blank" rel="noopener"><span class="nw">LINE</span>で<wbr>友だち追加する</a>
+      <p class="cta-note" data-phase="before during">退会は<span class="nw">FANTSアプリ</span>から<wbr><span class="nw">手続きできます。</span></p>
     </div>
 
     <p class="lead"><span class="ln">食事も<wbr>運動も<wbr>がんばったのに、</span><br><span class="ln">脚だけ<wbr>変わらない。<wbr>それは、</span><br><span class="ln">努力が<wbr>足りないからではありません。</span></p>
@@ -526,7 +528,7 @@ footer .line-note{max-width:34em;margin:0 auto 10px;font-size:11.5px;color:#AEB5
       </div>
       <div class="ps-card">
         <p class="ps-pain"><span class="ps-ic ng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg></span><span>ひとりで<wbr>黙々と<wbr>やるだけでは、<wbr><span class="nw">モチベーション</span><span class="nw">が続かない。</span></span></p>
-        <p class="ps-sol"><span class="ps-ic ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>毎週の<wbr><span class="nw">ライブ</span></b>で、<wbr>一緒に<wbr>体を<wbr>動かします。<wbr>顔出しは<wbr><span class="nw">不要です。</span></span></p>
+        <p class="ps-sol"><span class="ps-ic ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>毎週の<wbr><span class="nw">ライブ</span></b>で、<wbr>一緒に<wbr>体を<wbr>動かします。<wbr>顔出し不要で、<wbr><span class="nw">パジャマ</span>の<wbr>ままでも<wbr><span class="nw">参加できます。</span></span></p>
       </div>
       <div class="ps-card">
         <p class="ps-pain"><span class="ps-ic ng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg></span><span>自己流で、<wbr>この<wbr>やり方で<wbr>合っているのか<wbr><span class="nw">分からない。</span></span></p>
@@ -686,10 +688,10 @@ footer .line-note{max-width:34em;margin:0 auto 10px;font-size:11.5px;color:#AEB5
         <h3>月額払い</h3>
         <p class="was" data-phase="before during"><s>通常 <span data-text="monthlyPrice">7,000</span>円</s></p>
         <p class="price"><span data-text="nowPrice">6,500</span><small>円／月</small></p>
-        <p class="calc" data-phase="before during"><b>初回募集で<wbr>入会された<wbr>方は、<wbr>退会しない限りずっと<wbr>この価格です。</b></p>
-        <p class="calc">動画見放題・毎週の<wbr><span class="nw">ライブ・</span><span class="nw">質問BOX</span><span class="nw">・メンバー</span>同士の<wbr>交流が、<wbr>すべて<wbr><span class="nw">含まれています。</span></p>
+        <p class="calc" data-phase="before during"><b>初回募集で<wbr>入会された<wbr>方は、<wbr>退会しない限りずっと<wbr><span class="nw">この価格です。</span></b></p>
+        <p class="calc">動画見放題・毎週の<wbr><span class="nw">ライブ・</span><span class="nw">質問BOX</span><span class="nw">・メンバー</span><span class="nw">同士の交流が、</span><wbr><span class="nw">すべて含まれています。</span></p>
       </div>
-      <div class="plan annual">
+      <div class="plan annual" data-phase="after" hidden>
         <span class="tag" data-phase="after" hidden>実質1か<wbr>月分無料</span>
         <h3>年間払い</h3>
         <p class="price"><span data-text="annualPrice">77,000</span><small>円／年</small></p>
@@ -717,6 +719,7 @@ footer .line-note{max-width:34em;margin:0 auto 10px;font-size:11.5px;color:#AEB5
     <p class="note" data-phase="before during">※初回募集で<wbr>入会後、<wbr>退会して<wbr>再入会される<wbr>場合は、<wbr>その<wbr>時点の<wbr>通常価格に<wbr><span class="nw">なります。</span></p>
     <p class="note">入会の<wbr>受付は、<wbr>募集期間中のみ<wbr>行っています。<span data-phase="after">次回の<wbr>募集時期は、<wbr>公式<span class="nw">LINE</span>で<wbr>お知らせします。</span></p>
     <a class="cta line" href="https://lin.ee/xUnPVEJ" data-href="lineUrl" data-cta="main" target="_blank" rel="noopener"><span class="nw">LINE</span>で<wbr>友だち追加する</a>
+      <p class="cta-note" data-phase="before during">退会は<span class="nw">FANTSアプリ</span>から<wbr><span class="nw">手続きできます。</span></p>
 
     <div class="terms">
       <h3>ご入会前に<wbr>ご確認ください</h3>
@@ -743,7 +746,7 @@ footer .line-note{max-width:34em;margin:0 auto 10px;font-size:11.5px;color:#AEB5
       <details><summary><span class="nw">ライブ</span>は<wbr><span class="nw">いつですか？</span></summary><p>現在は<span data-text="liveTime">毎週<wbr>金曜の<wbr>朝<span class="nw">7時</span>から<wbr>約<span class="nw">30分</span></span>です。<wbr>時間は<wbr>変更に<wbr>なる<wbr>場合が<wbr><span class="nw">あります。</span></p></details>
       <details><summary><span class="nw">ライブ</span>に<wbr>参加できない<wbr>日は<wbr><span class="nw">どうすればいいですか？</span></summary><p><span class="nw">ライブ</span>は<wbr>録画しているので、<wbr><span class="nw">2ヶ月</span>間いつでも<wbr><span class="nw">見返せます。</span></p></details>
       <details><summary>道具は<wbr><span class="nw">必要ですか？</span></summary><p>基本的には<wbr>必要ありません。<wbr>一部の<wbr><span class="nw">エクササイズ</span>で、<wbr><span class="nw">チューブ</span>や<wbr><span class="nw">テニスボール</span>を<wbr>使う<wbr>ものが<wbr><span class="nw">あります。</span></p></details>
-      <details><summary><span class="nw">ライブ</span>で<wbr>顔を<wbr>出さないと<wbr><span class="nw">いけませんか？</span></summary><p>いいえ、<wbr>顔出しは<wbr>必要ありません。<wbr>画面を<wbr>見ながら、<wbr>一緒に<wbr>体を<wbr>動かすだけで<wbr><span class="nw">大丈夫です。</span></p></details>
+      <details><summary><span class="nw">ライブ</span>で<wbr>顔を<wbr>出さないと<wbr><span class="nw">いけませんか？</span></summary><p>いいえ、<wbr>顔出しは<wbr>必要ありません。<wbr><span class="nw">パジャマ</span>の<wbr>ままでも<wbr>大丈夫です。<wbr>画面を<wbr>見ながら、<wbr>一緒に<wbr>体を<wbr>動かすだけで<wbr><span class="nw">OKです。</span></p></details>
       <details><summary>動画は<wbr>いつでも<wbr><span class="nw">見られますか？</span></summary><p>はい。<wbr>4つの<wbr><span class="nw">ジャンル・</span><span class="nw">30</span>本以上の<wbr>動画が、<wbr>いつでも<wbr>何度でも<wbr>見放題です<wbr>（順次追加していきます）。<wbr><span class="nw">ライブ</span>の<wbr>録画も、<wbr><span class="nw">2ヶ月間見返せます。</span></p></details>
       <details><summary>自分の<wbr><span class="nw">フォーム</span>を<wbr>見て<wbr><span class="nw">もらえますか？</span></summary><p>一人ひとりの<wbr>動画<span class="nw">チェック</span>は<wbr>行っていません。<wbr><span class="nw">ライブ</span>中の<wbr><span class="nw">チャット</span>や<wbr><span class="nw">質問BOX</span>で、<wbr><span class="nw">直接質問できます。</span></p></details>
       <details><summary>何で<wbr><span class="nw">見るのですか？</span></summary><p><span class="nw">FANTS</span>の<wbr><span class="nw">アプリ</span>で<wbr><span class="nw">視聴します。</span></p></details>
@@ -762,7 +765,7 @@ footer .line-note{max-width:34em;margin:0 auto 10px;font-size:11.5px;color:#AEB5
     <p>毎週の<wbr>朝<span class="nw">30分</span>が、<wbr>これからの<wbr>体の<wbr><span class="nw">土台に。</span><br>脚の<wbr><span class="nw">ライン</span>に<wbr>自信が<wbr>持てる<wbr>毎日を、<wbr><span class="nw">ここから。</span></p>
     <div class="cd-box" data-phase="before during"><p class="cd-box-label" data-cd-label></p><p class="cd-box-time" data-cd-big></p><p class="cd-box-period">申込期間：<span data-text="campaignPeriod"><span class="nw">11</span>/<span class="nw">22</span><wbr>（日）〜 <span class="nw">11</span>/<span class="nw">30</span><wbr>（月）<wbr><span class="nw">23</span>:<span class="nw">59</span></span></p></div>
     <a class="cta line" href="https://lin.ee/xUnPVEJ" data-href="lineUrl" data-cta="main" target="_blank" rel="noopener"><span class="nw">LINE</span>で<wbr>友だち追加する</a>
-    <p class="cta-note" data-phase="after">募集の<wbr>お知らせや、<wbr><span class="nw">サロン</span>の<wbr>最新情報を<wbr><span class="nw">お届けします。</span></p><p class="cta-note" data-phase="before during"><span class="nw">FANTS</span>の<wbr>入会<span class="nw">ページ</span>に<wbr><span class="nw">進みます。</span></p>
+    <p class="cta-note" data-phase="after">募集の<wbr>お知らせや、<wbr><span class="nw">サロン</span>の<wbr>最新情報を<wbr><span class="nw">お届けします。</span></p><p class="cta-note" data-phase="before during"><span class="nw">FANTS</span>の<wbr>入会<span class="nw">ページ</span>に<wbr><span class="nw">進みます。</span><br>退会は<span class="nw">FANTSアプリ</span>から<wbr><span class="nw">手続きできます。</span></p>
   </div>
 </section>
 
